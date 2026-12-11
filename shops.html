@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verified Perfume Shops in Baguio | Ethereal Mist In The Mountains</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Ethereal Mist In The Mountains</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shops.html" class="active" aria-current="page">Verified Shops</a>
+      <a href="map.html">Scent Map</a>
+      <a href="guide.html">Authenticity Guide</a>
+      <a href="insights.html">Price &amp; Data</a>
+      <a href="faq.html">FAQ &amp; Help</a>
+      <a href="contact.html">Submit &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Verified Baguio Perfume Shops</h1>
+      <p>Filter local oil bars, Cordillera pine perfumers, and batch-verified designer counters.</p>
+    </section>
+    <section class="panel">
+      <h2>Filter Verified Fragrance Shops</h2>
+      <p class="meta-text">Search by street, mall landmark, or scent family to find a counter that fits your budget.</p>
+      <div class="search-bar">
+        <label for="search-input" class="meta-text">Search area or scent:</label>
+        <input type="text" id="search-input" placeholder="e.g., Session Road, Luneta Hill, Pine, Coffee">
+        <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+      </div>
+      <div class="filter-pills" id="filter-pills">
+        <button type="button" class="pill active" data-filter="all">All Verified Shops</button>
+        <button type="button" class="pill" data-filter="Woody &amp; Fresh">Woody &amp; Fresh</button>
+        <button type="button" class="pill" data-filter="Oil-Based &amp; Custom">Oil-Based &amp; Custom</button>
+        <button type="button" class="pill" data-filter="Designer &amp; Niche">Designer &amp; Niche</button>
+      </div>
+      <p id="results-count" class="meta-text spaced-top">Showing 5 verified shops in Baguio City</p>
+    </section>
+
+    <section class="card-grid spaced-top" id="shops-grid">
+      <article class="shop-card" data-category="Woody &amp; Fresh">
+        <figure>
+          <img src="assets/shop-pine-mist.svg" alt="Pine and Mist Perfumery display shelf on Session Road">
+          <figcaption>Verified batch shelf at Mid-Session Road.</figcaption>
+        </figure>
+        <span class="tag">Woody &amp; Fresh</span>
+        <h3>Pine &amp; Mist Perfumery</h3>
+        <p class="meta-text">Session Road, near Malcolm Square &bull; 9:30 AM – 8:00 PM</p>
+        <p><strong>Price Range:</strong> ₱350 – ₱1,800</p>
+        <p>Hand-blended Cordillera pine, cedar, and rain-inspired Eau de Parfum with FDA-notified ingredients.</p>
+      </article>
+
+      <article class="shop-card" data-category="Oil-Based &amp; Custom">
+        <figure>
+          <img src="assets/shop-session-bar.svg" alt="Session Scent Bar custom fragrance oil droppers">
+          <figcaption>Fresh oil blending bar on Upper Session Road.</figcaption>
+        </figure>
+        <span class="tag">Oil-Based &amp; Custom</span>
+        <h3>Session Scent Bar</h3>
+        <p class="meta-text">Upper Session Road &bull; 10:00 AM – 8:30 PM</p>
+        <p><strong>Price Range:</strong> ₱250 – ₱1,200</p>
+        <p>Create custom 30% oil-based blends such as Roasted Sagada Coffee &amp; Amber mixed live at the counter.</p>
+      </article>
+
+      <article class="shop-card" data-category="Designer &amp; Niche">
+        <figure>
+          <img src="assets/shop-highland-lounge.svg" alt="Highland Fragrance Lounge decant bottles and gift sets">
+          <figcaption>Decant and full-bottle counter near Luneta Hill.</figcaption>
+        </figure>
+        <span class="tag">Designer &amp; Niche</span>
+        <h3>Highland Fragrance Lounge</h3>
+        <p class="meta-text">Luneta Hill (SM City Baguio Vicinity) &bull; 10:00 AM – 9:00 PM</p>
+        <p><strong>Price Range:</strong> ₱450 (Decants) – ₱9,500</p>
+        <p>Batch-code verified imported designer perfumes and transparent 5ml/10ml glass decants.</p>
+      </article>
+
+      <article class="shop-card" data-category="Designer &amp; Niche">
+        <figure>
+          <img src="assets/shop-porta-vaga.svg" alt="Porta Vaga Scent Vault authorized fragrance counter">
+          <figcaption>2nd Floor retail counter inside Porta Vaga Mall.</figcaption>
+        </figure>
+        <span class="tag">Designer &amp; Niche</span>
+        <h3>Porta Vaga Scent Vault</h3>
+        <p class="meta-text">2nd Floor, Porta Vaga Mall, Session Road &bull; 9:00 AM – 8:00 PM</p>
+        <p><strong>Price Range:</strong> ₱300 – ₱7,800</p>
+        <p>Authorized distributor stock with intact serial stickers, retail boxes, and travel atomizer refills.</p>
+      </article>
+
+      <article class="shop-card" data-category="Woody &amp; Fresh">
+        <figure>
+          <img src="assets/shop-burnham-botanicals.svg" alt="Burnham Botanicals highland pine and cypress roll-on oils">
+          <figcaption>Botanical roll-on counter across Burnham Park.</figcaption>
+        </figure>
+        <span class="tag">Woody &amp; Fresh</span>
+        <h3>Burnham Botanicals &amp; Oils</h3>
+        <p class="meta-text">Harrison Road, across Burnham Park &bull; 8:30 AM – 7:30 PM</p>
+        <p><strong>Price Range:</strong> ₱200 – ₱950</p>
+        <p>Cordillera botanical roll-ons, cypress mists, and lavender-pine pillow sprays made from local extracts.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Ready to Plan Your Visit?</h2>
+      <p>Check exact walking landmarks on our interactive map or submit a new Baguio shop for verification.</p>
+      <div class="cta-group">
+        <a href="map.html" class="btn-primary">Open Interactive Baguio Scent Map</a>
+        <a href="contact.html" class="btn-secondary">Suggest a Shop for Review</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Ethereal Mist In The Mountains &bull; Baguio City Fragrance Verification Guide.</p>
+      <p>Need quick help? <a href="faq.html">Read the FAQ</a> or email <a href="mailto:hello@etherealmistbaguio.ph">hello@etherealmistbaguio.ph</a></p>
+    </div>
+  </footer>
+  <script>
+    const searchInput = document.getElementById("search-input");
+    const resetBtn = document.getElementById("reset-btn");
+    const pills = document.querySelectorAll(".pill");
+    const cards = document.querySelectorAll("#shops-grid .shop-card");
+    const countLabel = document.getElementById("results-count");
+    let currentFilter = "all";
+
+    function filterCards() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const cat = card.dataset.category;
+        const text = card.textContent.toLowerCase();
+        const matchCat = currentFilter === "all" || cat === currentFilter;
+        const matchQuery = !q || text.includes(q);
+        if (matchCat && matchQuery) {
+          card.style.display = "";
+          visible++;
+        } else {
+          card.style.display = "none";
+        }
+      });
+      countLabel.textContent = "Showing " + visible + " verified shop" + (visible === 1 ? "" : "s") + " in Baguio City";
+    }
+
+    pills.forEach(pill => {
+      pill.addEventListener("click", () => {
+        pills.forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        currentFilter = pill.dataset.filter;
+        filterCards();
+      });
+    });
+
+    searchInput.addEventListener("input", filterCards);
+    resetBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      currentFilter = "all";
+      pills.forEach(p => p.classList.remove("active"));
+      pills[0].classList.add("active");
+      filterCards();
+    });
+  </script>
+</body>
+</html>

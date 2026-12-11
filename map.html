@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Baguio Scent Map | Ethereal Mist In The Mountains</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Ethereal Mist In The Mountains</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shops.html">Verified Shops</a>
+      <a href="map.html" class="active" aria-current="page">Scent Map</a>
+      <a href="guide.html">Authenticity Guide</a>
+      <a href="insights.html">Price &amp; Data</a>
+      <a href="faq.html">FAQ &amp; Help</a>
+      <a href="contact.html">Submit &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Interactive Baguio Scent Map</h1>
+      <p>Explore walking routes and landmark pins across Session Road, Luneta Hill, and Burnham Park.</p>
+    </section>
+    <section class="two-col-grid">
+      <div class="card">
+        <h2>Interactive Baguio Landmark Map</h2>
+        <p class="meta-text">Select any pin around Session Road, Luneta Hill, or Burnham Park to view counter details.</p>
+        <div class="map-board" role="region" aria-label="Interactive landmark map of Baguio City perfume shops">
+          <button type="button" class="map-pin pin-portavaga" data-index="3">Porta Vaga</button>
+          <button type="button" class="map-pin pin-session active" data-index="0">Mid-Session</button>
+          <button type="button" class="map-pin pin-upper" data-index="1">Upper Session</button>
+          <button type="button" class="map-pin pin-luneta" data-index="2">Luneta / SM</button>
+          <button type="button" class="map-pin pin-burnham" data-index="4">Burnham / Harrison</button>
+          <span class="map-landmark">Burnham Park &amp; Session Road Corridor</span>
+        </div>
+      </div>
+
+      <article class="card" id="map-detail">
+        <span class="tag">Woody &amp; Fresh</span>
+        <h2>Pine &amp; Mist Perfumery</h2>
+        <p><strong>Landmark:</strong> Mid-Session Road, near Malcolm Square</p>
+        <p><strong>Hours:</strong> 9:30 AM – 8:00 PM</p>
+        <p><strong>Price Range:</strong> ₱350 – ₱1,800</p>
+        <p><strong>Verification Note:</strong> Small-batch Cordillera pine and cedar formulations with FDA-notified ingredient labels.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2 class="section-title">Walking Route Summary Table</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Shop Name</th>
+              <th>Baguio Landmark</th>
+              <th>Walk Time from Malcolm Square</th>
+              <th>Primary Specialty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pine &amp; Mist Perfumery</td>
+              <td>Mid-Session Road</td>
+              <td>2 minutes</td>
+              <td>Woody &amp; Fresh Pine EDP</td>
+            </tr>
+            <tr>
+              <td>Porta Vaga Scent Vault</td>
+              <td>2F Porta Vaga Mall</td>
+              <td>4 minutes</td>
+              <td>Batch-Verified Designer Bottles</td>
+            </tr>
+            <tr>
+              <td>Burnham Botanicals &amp; Oils</td>
+              <td>Harrison Road (Burnham Lake)</td>
+              <td>6 minutes</td>
+              <td>Botanical Roll-Ons &amp; Mists</td>
+            </tr>
+            <tr>
+              <td>Session Scent Bar</td>
+              <td>Upper Session Road</td>
+              <td>8 minutes</td>
+              <td>Custom 30% Oil Blends</td>
+            </tr>
+            <tr>
+              <td>Highland Fragrance Lounge</td>
+              <td>Luneta Hill (SM Vicinity)</td>
+              <td>12 minutes</td>
+              <td>Authentic Decants &amp; Gift Sets</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Ethereal Mist In The Mountains &bull; Baguio City Fragrance Verification Guide.</p>
+      <p>Need quick help? <a href="faq.html">Read the FAQ</a> or email <a href="mailto:hello@etherealmistbaguio.ph">hello@etherealmistbaguio.ph</a></p>
+    </div>
+  </footer>
+  <script>
+    const mapShops = [
+      {
+        tag: "Woody & Fresh",
+        name: "Pine & Mist Perfumery",
+        landmark: "Mid-Session Road, near Malcolm Square",
+        hours: "9:30 AM – 8:00 PM",
+        price: "₱350 – ₱1,800",
+        note: "Small-batch Cordillera pine and cedar formulations with FDA-notified ingredient labels."
+      },
+      {
+        tag: "Oil-Based & Custom",
+        name: "Session Scent Bar",
+        landmark: "Upper Session Road, 3 mins from Post Office Loop",
+        hours: "10:00 AM – 8:30 PM",
+        price: "₱250 – ₱1,200",
+        note: "Pure imported fragrance oils blended fresh at the counter in front of customers."
+      },
+      {
+        tag: "Designer & Niche",
+        name: "Highland Fragrance Lounge",
+        landmark: "Luneta Hill (SM City Baguio Vicinity)",
+        hours: "10:00 AM – 9:00 PM",
+        price: "₱450 (Decants) – ₱9,500",
+        note: "Batch-code verified full bottles with transparent 5ml and 10ml decanting."
+      },
+      {
+        tag: "Designer & Niche",
+        name: "Porta Vaga Scent Vault",
+        landmark: "2nd Floor, Porta Vaga Mall, Session Road",
+        hours: "9:00 AM – 8:00 PM",
+        price: "₱300 – ₱7,800",
+        note: "Authorized distributor stock with verifiable serial and batch stickers."
+      },
+      {
+        tag: "Woody & Fresh",
+        name: "Burnham Botanicals & Oils",
+        landmark: "Harrison Road, across Burnham Park Lake Area",
+        hours: "8:30 AM – 7:30 PM",
+        price: "₱200 – ₱950",
+        note: "Locally crafted botanical extracts sourced from Cordillera growers."
+      }
+    ];
+
+    const mapPins = document.querySelectorAll(".map-pin");
+    const mapDetail = document.getElementById("map-detail");
+
+    mapPins.forEach(pin => {
+      pin.addEventListener("click", () => {
+        mapPins.forEach(p => p.classList.remove("active"));
+        pin.classList.add("active");
+        const s = mapShops[Number(pin.dataset.index)];
+        mapDetail.innerHTML =
+          '<span class="tag">' + s.tag + '</span>' +
+          '<h2>' + s.name + '</h2>' +
+          '<p><strong>Landmark:</strong> ' + s.landmark + '</p>' +
+          '<p><strong>Hours:</strong> ' + s.hours + '</p>' +
+          '<p><strong>Price Range:</strong> ' + s.price + '</p>' +
+          '<p><strong>Verification Note:</strong> ' + s.note + '</p>';
+      });
+    });
+  </script>
+</body>
+</html>
